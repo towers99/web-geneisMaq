@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-color: rgb(245, 229, 229);
+}
+
+.logo{
+    width: 150px;
+    height: 150px;
+}
+
+.titulo{
+    font-size: 40px;
+     display: inline-block;
+     position: relative;
+     bottom: 55px;
+}
+
+.encabezado{
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* formulario */
+
+
+.inicioSecion{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 250px;
+}
+
+.formulario{
+    width: min-content;
+}
+
+.enlaces{
+    position: absolute;
+    display: block;
+    width: 400px;
+    height: 250px;
+}
+
+
+label{
+    display: block;
+    margin: 8px 0;
+    font-weight: bold;
+       
+}
+
+.espacio{
+    width: 400px;
+    height: 40px;
+}
+
+.recordar{
+    display: inline-block;
+}
+
+
+.botonLogin{
+    position: absolute;
+    left: 36%;
+    width: 100px;
+    height: 25px;
+    font-weight: bold;
+    color: #000000;
+    border: 2px solid #ffffff;
+    border-radius: 5px;
+}
+
+
+.botonLogin:hover{
+     background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 5px;
+}
+
+.botonLogin:hover{
+    width: 115px;
+    height: 30px;
+    transition: 0.5s;
+}
+
+a{
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.recuperarContraseña{
+    width: max-content;
+    position: absolute;
+    left: 57%;
+    bottom: 24%;
+    margin: 8px 0;
+}
+
+.linkRegistrar{
+    position: absolute;
+     top: 90%;
+     right: 0;
+}
+
+.linkPost{
+   position: absolute;
+   bottom: 0;
+   left: 0;
+}
