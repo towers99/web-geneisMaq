@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    list-style: none;
+}
+
+body{
+      background-color: rgb(245, 229, 229);
+      display: flex;
+      justify-content: center;
+}
+
+
+.sectionDeProductos{
+    background-color: rgba(190, 163, 163, 0.2);
+    width: 60%;
+    height: 300px;
+    display: flex; 
+    justify-content: center;
+    margin: 200px auto 200px auto;
+}
+
+.cajaDeProductos{
+  margin: 20px 0 20px 0;
+}
+
+
+
+label{
+    margin: 5px 0 5px 0;
+    display: block;
+}
+
+textarea{
+    max-width: 200px;
+    max-height: 100px;
+    min-width: 200px;
+    min-height: 100px;
+}
+
+a{
+    position: relative;
+    top: 15px;
+    margin: 5px;
+}
+
+.bi{
+  font-size: 20px;
+}

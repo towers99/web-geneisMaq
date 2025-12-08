@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    list-style: none;
+}
+
+body{
+      background-color: rgb(245, 229, 229);
+      display: flex;
+      justify-content: center;
+}
+
+
+.secionDeAgregarProducto{
+    margin: 120px 0 120px 0;
+    background-color: black;
+    width: 300px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    border-radius: 5px;
+}
+
+input{
+
+    display: block;
+    border-radius: 3px;
+}
+
+label{
+    font-weight: bold;
+    display: block;
+    margin: 10px 0 10px 0;
+    color: white;
+}
+
+a{
+    width: max-content;
+    height: max-content;
+    position: relative;
+    top: 50px;
+   
+    color: white;
+}
+
+.bi{
+    font-size: 30px;
+}
+
+.flecha{
+    display: inline;
+    height: min-content;
+    position: absolute;
+    bottom: 100%;
+    right: 90%;
+    font-size: 30px;
+    color: black;
+}

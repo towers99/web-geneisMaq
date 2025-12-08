@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+    list-style: none;
+}
+
+body{
+      background-color: rgb(245, 229, 229);
+      display: flex;
+      justify-content: center;
+}
+
+
+.sectionDeAjustes{
+    margin: 60px 0 60px 0;
+    width: 50%;
+    height: 500px;
+    background-color: rgb(226, 137, 137);
+}
+
+.ajustes{
+    width: 100%;
+   text-align: center;
+}
+
+.opcionesAjustes{
+    padding: 20px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+    color:  rgb(0, 0, 0);
+}
+
+.flecha{
+    display: inline;
+    height: min-content;
+    position: absolute;
+    bottom: 16%;
+    right: 48%;
+    font-size: 30px;
+}
